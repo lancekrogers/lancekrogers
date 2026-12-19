@@ -16,7 +16,7 @@
 
 ---
 
-Contact: [lance@blockhead.consulting](mailto:lance@blockhead.consulting) · [@LKRBuilds on X](https://x.com/LKRBuilds) · [LinkedIn](https://linkedin.com/in/lancekrogers)
+Contact [@LKRBuilds on X](https://x.com/LKRBuilds) · [LinkedIn](https://linkedin.com/in/lancekrogers)
 
 ---
 
